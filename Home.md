@@ -24,10 +24,22 @@ Dangerous certain consequences of an action.
 
 Alguns comandos básicos do Git são:
 `` ``
+xx
 git status
+xxx
 git add
+xxxx
 git commit
+xxxxx
 `` ``
 git status
+
 git add
+
 git commit
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
