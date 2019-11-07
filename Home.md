@@ -1,51 +1,25 @@
-Welcome to the TagPauloEdgardAspNetCore wiki!
-Olá, teste
+1. List item one.
++
+List item one continued with a second paragraph followed by an
+Indented block.
++
+.................
+$ ls *.sh
+$ mv *.sh ~/tmp
+.................
++
+List item continued with a third paragraph.
 
+2. List item two continued with an open block.
++
+--
+This paragraph is part of the preceding list item.
 
-[!NOTE]
-Information the user should notice even if skimming.
+a. This list is nested and does not require explicit item
+continuation.
++
+This paragraph is part of the preceding list item.
 
-[!TIP]
-Optional information to help a user be more successful.
+b. List item b.
 
-[!IMPORTANT]
-Essential information required for user success.
-
-[!CAUTION]
-Negative potential consequences of an action.
-
-[!WARNING]
-Dangerous certain consequences of an action.
-
-
-[div class="op_single_selector"]
-- [macOS](../docs/core/tutorials/using-on-macos.md)
-- [Windows](../docs/core/tutorials/with-visual-studio.md)
-
-Alguns comandos básicos do Git são:
-`` ``
-xx
-git status
-xxx
-git add
-xxxx
-git commit
-xxxxx
-`` ``
-git status
-
-git add
-
-git commit
-
-```
-function test() {
-  console.log("notice the blank line before this function?");
-}
-```
-
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-```
+This paragraph belongs to item two of the outer list.
