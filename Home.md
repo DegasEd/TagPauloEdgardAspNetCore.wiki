@@ -18,6 +18,6 @@ Negative potential consequences of an action.
 Dangerous certain consequences of an action.
 
 
-[!div class="op_single_selector"]
+[div class="op_single_selector"]
 - [macOS](../docs/core/tutorials/using-on-macos.md)
 - [Windows](../docs/core/tutorials/with-visual-studio.md)
